@@ -1,0 +1,14 @@
+name = "impurplecom"
+main = "index.ts"
+compatibility_date = "2026-06-26"
+account_id = "357f643b9930eda27adf70a6e3afd468"
+
+routes = [
+  { pattern = "logiscripts.com/*", zone_name = "logiscripts.com" },
+  { pattern = "www.logiscripts.com/*", zone_name = "logiscripts.com" },
+  { pattern = "im.purple.logiscripts.com/*", zone_name = "logiscripts.com" }
+]
+
+kv_namespaces = [
+  { binding = "KV", id = "876c0193fe4d479aa604c47604e66a5f" }
+]
